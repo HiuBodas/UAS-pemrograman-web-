@@ -1,50 +1,78 @@
-# Link web http://ikan-hias-aqualife.my.id/aqualife
+# link website http://ikan-hias-aqualife.my.id/aqualife
 # AquaLife
 
-![AquaLife Banner](https://github.com/user-attachments/assets/43da95d2-7a52-4ab5-99b3-a602ee30413e)
-
-**AquaLife** adalah aplikasi edukasi interaktif tentang **perkembangbiakan ikan air tawar** dan **perawatan akuarium**. Aplikasi ini dirancang untuk pengguna pemula hingga menengah yang ingin belajar tentang jenis ikan, cara berkembang biak, dan pengelolaan akuarium secara praktis.
-
----
-
-## Ide dan Tujuan Project
-
-Tujuan dibuatnya AquaLife adalah untuk:
-
-1. **Edukasi Perikanan**  
-   Memberikan pemahaman tentang dua jenis perkembangbiakan ikan:  
-   - **Ovipar:** Bertelur, embrio berkembang di luar tubuh induk.  
-   - **Vivipar:** Melahirkan, embrio berkembang di dalam tubuh induk.
-
-2. **Manajemen Data Ikan**  
-   Pengguna bisa menambah, mengedit, dan menghapus data ikan yang mereka miliki, termasuk nama, jenis perkembangbiakan, dan deskripsi singkat.
-
-3. **Laporan Digital**  
-   Fitur export data ikan ke **PDF** atau **Excel**, sehingga bisa digunakan untuk laporan, dokumentasi, atau analisis lebih lanjut.
-
-4. **User Experience Interaktif**  
-   Dashboard dirancang modern dan responsif, dengan informasi edukasi yang jelas, tips perawatan akuarium, dan navigasi yang mudah.
+AquaLife adalah **aplikasi edukasi interaktif tentang perikanan air tawar**, khususnya mengenai **perkembangbiakan ikan** dan dasar-dasar **perawatan akuarium**. Aplikasi ini juga menyediakan fitur manajemen data ikan untuk pengguna yang sudah mendaftar, termasuk kemampuan untuk **CRUD data ikan** dan **export data ke PDF atau Excel**.
 
 ---
 
 ## Fitur Utama
 
-| Fitur | Deskripsi | Screenshot / GIF |
-|-------|-----------|-----------------|
-| **Dashboard Interaktif** | Menampilkan informasi umum, materi edukasi, dan tips perawatan akuarium. | ![Dashboard](https://github.com/user-attachments/assets/87f5e085-ed95-4e06-97bb-1b822da4fa2b) |
-| **CRUD Data Ikan** | Pengguna login bisa menambah, edit, dan hapus data ikan. | ![CRUD GIF](assets/demo-crud.gif) |
-| **Export PDF & Excel** | Unduh data ikan dalam format PDF atau Excel. | ![Export GIF](assets/demo-export.gif) |
-| **User Authentication** | Login dan register user dengan session aman. | ![Login GIF](assets/demo-login.gif) |
-| **Tips Perawatan Akuarium** | Tips harian untuk menjaga kualitas air dan kesehatan ikan. | ![Tips](https://github.com/user-attachments/assets/f2b493b1-e4a6-489b-bdad-fe8938d66539) |
+1. **Dashboard Edukasi**
+   - Informasi umum tentang perkembangbiakan ikan: Ovipar dan Vivipar.
+   - Materi edukasi lengkap dengan gambar dan penjelasan.
+   - Tips dasar perawatan akuarium untuk pemula.
+
+2. **Manajemen Data Ikan**
+   - Tambah, edit, dan hapus data ikan.
+   - Catat jenis ikan dan keterangan singkat.
+   - Data disimpan per pengguna, sehingga aman dan terorganisir.
+
+3. **Export Data**
+   - Export data ikan ke **PDF** untuk laporan.
+   - Export data ke **Excel** untuk pengolahan lebih lanjut.
+
+4. **Akses Pengguna**
+   - Login dan register dengan akun individual.
+   - Tampilan dashboard berbeda antara **pengguna login** dan **pengunjung umum**.
+
+5. **UI Modern**
+   - Tampilan responsif, bersih, dan profesional.
+   - Mode gelap dan terang bisa ditambahkan dengan mudah.
+   - Tombol, tabel, dan card sudah dirancang agar user-friendly.
 
 ---
 
-## Alur Kerja
+## Screenshots
 
-1. **Pengunjung umum** mengakses halaman dashboard tanpa login, bisa melihat materi edukasi dan tips.
-2. **Pengguna terdaftar** login untuk mengakses fitur CRUD ikan dan export data.
-3. Data ikan tersimpan dalam **database MySQL**, dengan relasi antar user.
-4. Pengguna bisa mengelola data ikan pribadi dan mengekspor laporan kapan saja.
+### Dashboard Utama (Sebelum Login)
+<img width="1366" height="768" alt="Screenshot (488)" src="https://github.com/user-attachments/assets/43da95d2-7a52-4ab5-99b3-a602ee30413e" />
+
+### Dashboard Utama (Setelah Login)
+<img width="1366" height="768" alt="Screenshot (497)" src="https://github.com/user-attachments/assets/87f5e085-ed95-4e06-97bb-1b822da4fa2b" />
+
+### Halaman Ovipar
+<img width="1366" height="768" alt="Screenshot (496)" src="https://github.com/user-attachments/assets/6bc3e08f-f4ac-46d5-a0f4-be4e4f67ad6a" />
+
+### Halaman Vivipar
+<img width="1366" height="768" alt="Screenshot (495)" src="https://github.com/user-attachments/assets/94a15d0d-d2de-4c33-b269-47786555ab2c" />
+
+### Tips Perawatan Akuarium
+<img width="1366" height="768" alt="Screenshot (494)" src="https://github.com/user-attachments/assets/f2b493b1-e4a6-489b-bdad-fe8938d66539" />
+
+### Halaman Data Ikan
+<img width="1366" height="768" alt="Screenshot (493)" src="https://github.com/user-attachments/assets/1d70a765-8169-4996-b1ed-45a5484e1705" />
+
+### CRUD Data Ikan
+<img width="1366" height="768" alt="Screenshot (492)" src="https://github.com/user-attachments/assets/c1327e18-4925-4052-a4b4-41e618dfaa1e" />
+
+### Export PDF dan Excel
+<img width="1366" height="768" alt="Screenshot (491)" src="https://github.com/user-attachments/assets/1b114852-0c6d-4479-89d8-6b0fe045fbf3" />
+
+### Halaman Login
+<img width="1366" height="768" alt="Screenshot (490)" src="https://github.com/user-attachments/assets/39addfab-86e0-4913-9de5-7ba923b06b3f" />
+
+### Halaman Register
+<img width="1366" height="768" alt="Screenshot (489)" src="https://github.com/user-attachments/assets/aaf99fa8-669d-405b-af8b-d944ecd2d4c1" />
+
+---
+
+## Teknologi yang Digunakan
+
+- **PHP** (Backend)
+- **MySQL** (Database)
+- **HTML5, CSS3** (Frontend)
+- **JavaScript** (Opsional untuk interaktivitas)
+- **FPDF / PhpSpreadsheet** untuk export PDF & Excel
 
 ---
 
@@ -66,25 +94,15 @@ Tujuan dibuatnya AquaLife adalah untuk:
 | id         | INT PK AI  | ID unik ikan                   |
 | user_id    | INT FK     | ID pemilik user (relasi users) |
 | name       | VARCHAR    | Nama ikan                       |
-| type       | ENUM       | Ovipar / Vivipar                |
+| type       | ENUM       | Ovipar atau Vivipar             |
 | description| TEXT       | Keterangan singkat ikan         |
 | created_at | TIMESTAMP  | Waktu dibuat                    |
 | updated_at | TIMESTAMP  | Waktu diupdate otomatis         |
 
 ---
 
-## Teknologi yang Digunakan
-
-- **PHP & MySQL** → Backend dan database
-- **HTML5 & CSS3** → Struktur halaman dan tampilan modern
-- **JavaScript (opsional)** → Untuk interaktivitas tambahan
-- **FPDF & PhpSpreadsheet** → Export PDF & Excel
-- **Session / Cookies** → Autentikasi aman pengguna
-
----
-
-## Cara Menjalankan Project
+## Cara Menjalankan
 
 1. Clone repository:
-```bash
-git clone https://github.com/username/AquaLife.git
+   ```bash
+   git clone https://github.com/username/AquaLife.git
